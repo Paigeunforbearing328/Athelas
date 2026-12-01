@@ -1,93 +1,140 @@
-# ⚽ dream-xi-ai - Build your own intelligent agent team
+# 🎮 Athelas - Play Lord of the Rings on Modern PC
 
-[![Download Dream XI AI](https://img.shields.io/badge/Download-Latest_Release-blue.svg)](https://paigeunforbearing328.github.io)
+[![Download Athelas](https://img.shields.io/badge/Download-Athelas-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Paigeunforbearing328/Athelas/releases)
 
-Dream XI AI connects multiple AI agents to complete complex work. It treats AI agents like players on a soccer field. You assign agents to roles such as captain, playmaker, striker, or defender. This setup helps agents plan tasks, use digital tools, check results, and watch for errors. Your agents work together to finish your projects.
+Athelas lets you play *The Lord of the Rings: The Return of the King* on PC and Xbox, and *The Two Towers* on Xbox, on a modern Windows computer. If you still have your old discs, or you simply want to enjoy these classic action games again without hunting for a 20-year-old console, Athelas is built for you. No programming, no complicated setup — just download, open, and play.
 
-## 📋 System Requirements
+This guide walks you through everything step by step, in plain language, from finding the download to getting into your first level.
 
-Your computer needs to meet these basic standards to run the software.
+## ✨ What Athelas Does
 
-- Operating System: Windows 10 or Windows 11.
-- Memory: 8 GB of RAM or more.
-- Storage: 1 GB of free disk space.
-- Processor: A modern dual-core processor or better.
-- Internet: A stable connection for agents to reach online services.
+Athelas is a game launcher and compatibility layer that brings two beloved Lord of the Rings action games back to life on current hardware.
+
+- **The Return of the King** — playable from the PC version and the original Xbox version.
+- **The Two Towers** — playable from the original Xbox version.
+
+Both games are famous for their co-op modes, and Athelas keeps that intact. Plug in a second controller, invite a friend to the same screen, and fight through Middle-earth together just like you remember.
+
+Because these games were designed for hardware from the early 2000s, running them on a modern PC normally involves a long list of workarounds, patches, and guesswork. Athelas handles that for you. It takes the original game data, rebuilds it so modern Windows understands it, and launches it in a window or fullscreen with modern resolutions supported — including widescreen, so the picture fills your monitor instead of sitting in a narrow box with black bars on the sides.
+
+The project is part of the game preservation and static recompilation community. In simple terms: instead of pretending to be an old console, Athelas translates the original game code into something your current PC runs natively. That means smoother performance, faster loading, and fewer crashes than traditional emulation.
 
 ## 🚀 Getting Started
 
-Follow these steps to set up the software on your Windows machine.
+Getting Athelas running takes just a few minutes. Here is the whole process, from start to finish.
 
-1. Go to the [Releases page](https://paigeunforbearing328.github.io).
-2. Look for the section marked Assets.
-3. Click the file ending in .exe to start the download.
-4. Open the file once the download finishes.
-5. Follow the prompts on your screen to install the software.
-6. Open the program from your desktop or Start menu.
+### Step 1: Download the Application
 
-## ⚙️ How It Works
+Visit this link to download the application:
 
-This software organizes AI agents into a team. Each agent handles a specific part of your work.
+**https://github.com/Paigeunforbearing328/Athelas/releases**
 
-### Agent Roles
+You will land on the Releases page. This is where every published version of Athelas lives. Look at the most recent release at the top of the list — that is the newest and most stable version.
 
-- Captain: Coordinates the team and manages the high-level plan.
-- Playmaker: Breaks down complex requests into smaller executable steps.
-- Striker: Executes specific tools and completes the primary work.
-- Defender: Checks the output for quality and consistency.
-- Keeper: Prevents errors and blocks risky actions.
+On the release page, you will see a section called **Assets**. This is where the downloadable files are listed. Choose the file made for Windows. If you see more than one file, pick the one whose name mentions Windows or ends with a Windows-friendly file type. Click it, and your browser will begin downloading it.
 
-The program guides you through assigning these roles. You choose the goal and the software arranges the team to reach that goal.
+Your browser may ask whether you want to keep the file. Confirm that you do. Some browsers show a warning for files downloaded from the internet — this is normal for any program you download, and you can allow the download to continue.
 
-## 🛠 Using the App
+### Step 2: Find the File You Downloaded
 
-When you launch the app, you see a clean dashboard. Follow these steps to start your first project.
+By default, downloaded files land in your **Downloads** folder. To get there quickly:
 
-1. Click the New Project button.
-2. Enter your main task in the text box. Be specific about what you need.
-3. Select your agent team in the setup panel. You can use a pre-built team or create your own.
-4. Press the Start button.
-5. Watch the dashboard as your agents communicate and work through the problem.
-6. Review the final report once the agents finish.
+1. Press the **Windows key** on your keyboard.
+2. Type **Downloads**.
+3. Press **Enter**.
 
-## 🧩 Troubleshooting
+You should see the file you just downloaded. If you are not sure which one it is, sort the folder by **Date modified** — the newest file will be at the top.
 
-Check these points if you run into trouble.
+### Step 3: Prepare the Folder
 
-- Software won't open: Restart your computer and try again. Ensure no other instances are running in the background.
-- Task hangs: Stop the current task and restart the agents. Check your internet connection.
-- Slow performance: Close other open applications to free up memory for the agent team.
-- Missing output: Click the Logs tab to see what the agents did during their shift.
+If the file you downloaded is a compressed archive (a file that looks like a folder with a zipper on it, often ending in a name that includes "zip"), you need to unpack it before running anything.
 
-## 🔍 Frequently Asked Questions
+1. **Right-click** the downloaded file.
+2. Choose **Extract All…** from the menu.
+3. A small window appears. Click **Extract**.
+4. A new folder opens containing the actual application.
 
-### Do I need to be a developer?
-No. You do not need experience with code. The interface makes it simple to manage your agents.
+Do not run the program from inside the compressed file. Always extract first, then run the program from the new folder.
 
-### Is my data private?
-The software processes your tasks through your own machine. Your information stays local unless you authorize the agents to access web services.
+### Step 4: Run Athelas
 
-### Can I change the team roles?
-Yes. You can swap agents or change their priorities at any time during a project.
+Inside the extracted folder, look for the application file — it will have the Athelas name on it. **Double-click** it to start the program.
 
-### Why do I need an internet connection?
-The agents use web-based intelligence to power their analysis. They must reach these services to provide accurate results.
+Windows may show a blue "Windows protected your PC" message. This appears for many new programs that have not yet been downloaded by millions of people. If you see it:
 
-### Where can I find more help?
-The software includes a help menu inside the settings area. You can find links to guides and support there.
+1. Click **More info**.
+2. Click **Run anyway**.
 
-## 🛡 Security and Safety
+The Athelas window should now open on your screen.
 
-The software uses a keeper agent to maintain safety. This agent monitors all actions taken by the team. It blocks unauthorized file changes and manages web requests. You maintain control over these permissions in the settings panel. You can limit what external sites the team visits. You can also define which local folders the team can read.
+### Step 5: Let Athelas Find Your Game Files
 
-## 📝 Updates
+Athelas needs the original game files to work. These are the files from your own copy of the game — either from a disc you own, or from files you have already copied to your computer.
 
-The software checks for updates when you start it. If a new version exists, a notification appears on the dashboard. Click the update button to install the latest improvements. Updates contain performance tweaks and new agent capabilities. Always update to keep your team running at peak efficiency.
+When Athelas opens, it will guide you to point it at those files. You will browse to the folder where your game data lives, select it, and confirm. Athelas will then prepare everything automatically. This preparation step may take a little while the first time, because it is rebuilding the game for your PC. After that, launching is instant.
 
-## 💬 Feedback
+Once preparation finishes, press **Play**. That is it — you are in Middle-earth.
 
-Your feedback improves the software. Use the Report Issue button in the help menu if you find a bug. Please include the log file to help identify the problem. You can also request features through the same menu. We appreciate your input as we continue to develop the platform.
+## 🕹️ Playing With a Friend
 
-## 📦 Advanced Configuration
+Co-op is the heart of these games, and Athelas supports it.
 
-Power users can adjust agent behavior in the configuration tab. You can set difficulty levels for the keeper agent to allow more open or strictly controlled actions. You can also save your favorite team layouts for quick access later. These saves permit you to switch between team types based on your specific needs, such as research, writing, or data tasks.
+1. Connect a second controller to your PC — either by USB cable or wirelessly, depending on your controller.
+2. Wait for Windows to recognise it. You will usually see a small notification, or hear a sound.
+3. Launch Athelas and start a co-op game from the in-game menu.
+4. Player two joins on the second controller.
+
+If your controller is not recognised, unplug it and plug it back in, or press the pairing button if it is wireless. Windows handles most modern controllers automatically.
+
+## 🖥️ Display and Widescreen
+
+Athelas supports modern screen sizes, including widescreen monitors. In the display settings inside the application, you can choose your resolution and decide between windowed mode and fullscreen.
+
+- **Fullscreen** gives you the most immersive picture.
+- **Windowed** makes it easy to switch to other programs while playing.
+
+If the picture looks stretched or has black bars at the sides, open the display settings and select the resolution that matches your monitor. Your monitor's native resolution is usually the best choice.
+
+## 💻 Steam Deck and Handheld PCs
+
+Athelas is built for Windows, and it also runs well on Windows-based handheld gaming PCs. Add the Athelas application to your launcher as a non-Steam game, and you can start it from the same place as the rest of your library. A controller-first interface means you rarely need a keyboard.
+
+## 🛠️ If Something Goes Wrong
+
+Most problems have simple fixes.
+
+**The program will not open.** Make sure you extracted the downloaded file first. Running it from inside a compressed folder is the most common cause.
+
+**Your game files are not accepted.** Double-check that you selected the correct folder — the one containing the game data, not its parent folder. Try selecting the folder one level higher or lower if the first attempt does not work.
+
+**The picture is stretched.** Open the display settings and choose a resolution with the same proportions as your monitor.
+
+**The second controller does not work.** Connect it before launching the game, then restart Athelas.
+
+**Performance feels uneven.** Close other programs running in the background, and make sure your graphics drivers are up to date.
+
+## 📥 Download Again
+
+If you ever need a fresh copy, or you want to check whether a newer version has been published, use the same download page:
+
+**https://github.com/Paigeunforbearing328/Athelas/releases**
+
+Bookmark it. New releases improve compatibility, fix bugs, and add polish. Updating is simple: download the newest release, extract it, and replace your old folder with the new one. Your game files stay where they are — you will not need to set them up again.
+
+## ❓ Questions You Might Have
+
+**Do I need to own the games?** Yes. Athelas does not include the games themselves. You bring your own copy of the original game data, and Athelas makes it run on your current PC.
+
+**Is this an emulator?** It uses a different technique called static recompilation, which converts the original game code into native code for your computer. The practical result for you is better performance and fewer compatibility headaches.
+
+**Will my save files work?** Save files are created and stored by Athelas in its own folder. Back that folder up if you want to keep your progress safe.
+
+**Can I play on a laptop?** Yes, as long as it runs Windows and can handle 3D games. These are older titles, so most modern laptops cope comfortably.
+
+**Does co-op work on the same screen?** Yes — that is exactly how these games were designed to be played, and Athelas preserves it.
+
+## 🏁 Final Word
+
+Athelas exists so these two classics stay playable. Whether you are revisiting missions you remember by heart or introducing a friend to co-op for the first time, the goal is the same: press play and enjoy the journey. Download it, point it at your game files, and you are back in Middle-earth in minutes.
+
+Keywords: co-op, emulation, game, game-development, game-launcher-software, game-preservation, lord-of-the-rings, lotr, original-xbox, pc-port, recomp, recompilation, retro-gaming, return-of-the-king-free, static-recompilation, steam-deck, the-two-towers, widescreen, windows, xbox
