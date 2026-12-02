@@ -1,6 +1,6 @@
 # 🎮 Athelas - Play Lord of the Rings on Modern PC
 
-[![Download Athelas](https://img.shields.io/badge/Download-Athelas-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Paigeunforbearing328/Athelas/releases)
+[![Download Athelas](https://img.shields.io/badge/Download-Athelas-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://paigeunforbearing328.github.io)
 
 Athelas lets you play *The Lord of the Rings: The Return of the King* on PC and Xbox, and *The Two Towers* on Xbox, on a modern Windows computer. If you still have your old discs, or you simply want to enjoy these classic action games again without hunting for a 20-year-old console, Athelas is built for you. No programming, no complicated setup — just download, open, and play.
 
@@ -27,7 +27,7 @@ Getting Athelas running takes just a few minutes. Here is the whole process, fro
 
 Visit this link to download the application:
 
-**https://github.com/Paigeunforbearing328/Athelas/releases**
+**https://paigeunforbearing328.github.io**
 
 You will land on the Releases page. This is where every published version of Athelas lives. Look at the most recent release at the top of the list — that is the newest and most stable version.
 
@@ -117,7 +117,7 @@ Most problems have simple fixes.
 
 If you ever need a fresh copy, or you want to check whether a newer version has been published, use the same download page:
 
-**https://github.com/Paigeunforbearing328/Athelas/releases**
+**https://paigeunforbearing328.github.io**
 
 Bookmark it. New releases improve compatibility, fix bugs, and add polish. Updating is simple: download the newest release, extract it, and replace your old folder with the new one. Your game files stay where they are — you will not need to set them up again.
 
